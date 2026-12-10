@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /templates/
+Sitemap: https://hassanalizafarseo.github.io/sitemap.xml
