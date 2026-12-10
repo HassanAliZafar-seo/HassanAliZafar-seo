@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /templates/
-Sitemap: https://hassanalizafarseo.github.io/sitemap.xml
+Sitemap: https://hassanalizafar-seo.github.io/HassanAliZafar-seo/sitemap.xml
